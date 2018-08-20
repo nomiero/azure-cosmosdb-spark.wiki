@@ -19,13 +19,14 @@ You will need the following components
 - Create a databricks cluster 
 
 - Attach the Cosmos DB connector to the data bricks cluster
-
+![Add spark connector library to the cluster](https://github.com/nomiero/azure-cosmosdb-spark/blob/master/docs/images/powerbi/add_library.png)
  
 ## Creating Hive (Spark) table with Cosmos DB Data Source
 Now that your Databricks cluster can automatically connect to your Azure Cosmos DB cluster, you will need to build a table - the source of which is a Cosmos DB query.  This way from the Power BI perspective, it is only connecting to a Spark SQL table (not realizing that it is a Cosmos DB data source underneath).
 
 The easiest way to do this is to create a notebook that creates the sql table 
 
+![Create spark table]("https://github.com/nomiero/azure-cosmosdb-spark/blob/master/docs/images/powerbi/create_table.png")
 
 you can run a command to create an external table such as the one below:
 ```
