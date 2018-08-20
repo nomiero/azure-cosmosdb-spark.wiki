@@ -26,8 +26,6 @@ Now that your Databricks cluster can automatically connect to your Azure Cosmos 
 
 The easiest way to do this is to create a notebook that creates the sql table 
 
-![Create spark table]("https://github.com/nomiero/azure-cosmosdb-spark/blob/master/docs/images/powerbi/create_table.png")
-
 you can run a command to create an external table such as the one below:
 ```
 spark.sql("create table flights using com.microsoft.azure.cosmosdb.spark options (endpoint 'https://doctorwho.documents.azure.com:443/', database 'DepartureDelays', collection 'flights_pcoll', masterkey '$masterkey')")
